@@ -1,0 +1,26 @@
+KANTOORCABINE R11   /   AFTEKENMALLEN
+
+Elk model is beschikbaar als STL in millimeters en als bewerkbaar STEP-bestand.
+Importeer per hulpmiddel één formaat. De grootste mal meet 92 × 214 mm.
+Print de platte kant op het bed, op 100%, met de aanslagen omhoog.
+Draai de aftekenmallen na het printen om zodat de aanslag tegen het hout ligt.
+Voorgestelde startinstelling voor PLA of PETG is een laaghoogte van 0,2 mm en drie wandlijnen.
+Controleer met een schuifmaat. Verwijder bramen. Test op een reststuk.
+De gaten van 2,3 mm zijn voor een priem of potloodpunt. Haal de mal weg vóór je boort.
+Deze modellen zijn digitaal gecontroleerd en nog niet fysiek geprint.
+
+01   Leg de lange lip tegen een zichtbare rand van een regel. Gebruik het dichtstbijzijnde
+     gaatje voor 22 op een vlak van 44, het andere voor 35 op een vlak van 70.
+02   Leg de lip tegen de lange zijde van het vlak van 70. Lijn de twee inkepingen uit
+     op de hartlijn van de achterliggende stijl. Prik op 20 en 50 vanaf de aanslag.
+     Gebruik de uitzonderingen op de latei zoals aangegeven in de handleiding.
+03   Klem de lange lip langs de zijkant van K en de korte lip tegen de onderrand.
+     Markeer twee kolommen op 22 en 66. De rijen liggen 30, 145 en 185 mm boven
+     de onderrand. Boor de zes gaten pas na het wegnemen van de mal.
+04   Voegmaat 3. De drie gaatjes zijn een herkenningsteken. Ook bruikbaar voor het
+     inspringen van de buitenstijlen van A en V.
+05   Voegmaat 4. Te herkennen aan de vier gaatjes. Niet in de TG2-verbinding steken.
+     Gebruik twee of meer afstandhouders per voeg en haal ze weg na het vastzetten.
+
+Gebruik deze hulpstukken alleen om af te tekenen en tijdelijk afstand te houden.
+Ze zijn niet bedoeld voor het dragen van een last, als boorgeleider of als verbinding.

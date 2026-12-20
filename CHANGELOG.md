@@ -1,5 +1,16 @@
 # Wijzigingen
 
+## R11 · 20 december 2026
+
+[Projecthandleiding](R11/Projecthandleiding_Kantoorcabine_R11.pdf) · [Aftekenmallen](R11/Aftekenmallen_R11.zip) · [Zaaglijsten en inkoop](R11/lijsten/)
+
+- Het dak heeft twee kopregels en vijf langsliggers van 2362 mm. De harten liggen vanaf de voorrand op 22, 461, 900, 1339 en 1778 mm. De vier vakken zijn elk 395 mm breed.
+- B09 en B10 worden beide 2440 × 895 × 9 mm. De voeg van 4 mm ligt op C-H05. De zijranden blijven vastgeschroefd aan de kopregels. De extra zaagsnede levert twee gelijke stukken restplaat van 2440 × 321 mm op.
+- De schroeven voor de beide plaatranden en de koppeling van het dak aan de zijwanden hebben nieuwe posities. Gebruik hiervoor uitsluitend blad 29 en 35 van R11. De vloer, wanden, deuropening en mallen blijven gelijk.
+- De inkoop daalt van 22 naar 21 balken en van vijf naar vier dozen S50. Er zijn 9 lengtes van 5400 en 12 van 4800 nodig. H20 levert het reservestuk van 2716 mm. De zaagsnede blijft 4 mm.
+- Het model telt 1025 schroeven, waarvan 112 S50, 20 S80 en 28 S120 voor het dak. Het geschatte gewicht van het dak vóór wol en schroeven daalt van 52 naar 46 kg.
+- Het snijplan voor de wol op blad 9 hoort bij de vakindeling op blad 35. Eén hele plaat wol blijft over. De toepassing van 9 mm OSB met isolatie bij 439 mm hartafstand vraagt nog een constructieve toets.
+
 ## R10 · 20 december 2026
 
 [Projecthandleiding](R10/Projecthandleiding_Kantoorcabine_R10.pdf) · [Aftekenmallen](R10/Aftekenmallen_R10.zip) · [Zaaglijsten en inkoop](R10/lijsten/)
