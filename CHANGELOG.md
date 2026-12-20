@@ -1,5 +1,15 @@
 # Wijzigingen
 
+## R10 · 20 december 2026
+
+[Projecthandleiding](R10/Projecthandleiding_Kantoorcabine_R10.pdf) · [Aftekenmallen](R10/Aftekenmallen_R10.zip) · [Zaaglijsten en inkoop](R10/lijsten/)
+
+- Eén montagevolgorde voor zes losse segmenten. Het losse deurblad blijft buiten het casco.
+- De korte voet van 88 mm vervalt. Twee stijlen staan op het vloerdek. Koppelplaat K-B01 uit de rest van B11 verbindt ze met vloerrib F-H10. De plaat steekt plaatselijk 12 mm uit.
+- Het dak gaat van 22 naar 9 houten delen. Zeven liggers van 2362 mm lopen in de lengterichting van de twee 9 mm OSB-platen. De naad valt over de hele lengte op C-H07. De nieuwe buitenhoogte is 2613 mm.
+- Het project vraagt 111 m inkoophout, 2,4 m meer dan R9. De 22 handelslengtes leveren 54 onderdelen en een reserve van 2716 mm op H21. De 11 OSB-platen zijn verdeeld over 2 van 18 mm, 7 van 12 mm en 2 van 9 mm.
+- De boorpatronen, verdeling van de steenwol, papieren aftekenmal en printbare mal 03 zijn aangepast. De geometrische controle omvat 1051 schroefposities. Constructieve toetsing blijft nodig.
+
 ## R9 · 16 december 2026
 
 [Projecthandleiding](R9/Projecthandleiding_Kantoorcabine_R9.pdf) · [Aftekenmallen](R9/Aftekenmallen_R9.zip)
