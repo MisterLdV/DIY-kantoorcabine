@@ -1,0 +1,15 @@
+﻿Koopplaat 2440 × 1220,Onderdeel,Dikte (mm),Lengte (mm),Breedte (mm),Opmerking
+B01,F-B01,18,2440,1197,"TG2 • voorste deel, behoud de lange binnenrand"
+B02,F-B02,18,2440,597,"TG2 • achterste deel, behoud de passende binnenrand"
+B03,A-B01,12,2440,1220,Vol • achter links
+B04,A-B02,12,2440,1220,Vol • achter rechts
+B05,V-B01,12,2440,1220,Vol • voor links
+B06,V-B02,12,2440,1220,Vol • voor rechts
+B07,L-B01,12,2440,1220,Vol • linkerwand voor
+B08,L-B02,12,2440,407,"Drie stroken • 407 + 85 + 645, rest 71 na drie zaagsneden"
+B08,R-B01,12,2440,85,Uit dezelfde plaat als L-B02
+B08,R-B02,12,2440,645,Uit dezelfde plaat als L-B02
+B09,C-B01,12,2440,1220,Vol • plafond voor
+B10,C-B02,12,2440,570,"Eerst 570 over volle lengte, bovenstuk uit restant 2.440 × 646"
+B10,R-B03,12,894,360,Uit dezelfde plaat als C-B02
+B11,D-B01,12,2072,888,Deur • pas zagen na meten en keuze van de ophanging
